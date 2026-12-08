@@ -1,0 +1,1 @@
+"""IntraSocial Streamlit frontend package."""

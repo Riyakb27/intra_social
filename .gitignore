@@ -1,0 +1,17 @@
+# Python / Virtual Environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Environment & Secrets
+.env
+certs/
+*.pem
+
+# SQLite Database files
+*.db
+*.db-shm
+*.db-wal
